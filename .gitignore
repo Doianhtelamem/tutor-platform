@@ -1,0 +1,20 @@
+# --- PYTHON DEPENDENCIES ---
+# Không up môi trường ảo (venv) vì nó nặng và chạy theo máy cá nhân
+backend/venv/
+backend/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+
+frontend/node_modules/
+frontend/dist/
+
+
+.DS_Store
+Thumbs.db
+
+
+.env
+.env.local
+*.local
